@@ -1,0 +1,11 @@
+zlreel-android
+Copyright 2026 找事
+
+找事 App 组件库：https://github.com/unthetc/zlreel-android
+
+Bundled icons:
+- zl_video_reel_ic_like / zl_video_reel_ic_comment / zl_video_reel_ic_share:
+  Font Awesome Free 6.5.2, https://fontawesome.com/license/free
+  (Icons: CC BY 4.0; Font Awesome by Fonticons, Inc.)
+- zl_video_reel_ic_close / zl_video_reel_ic_play:
+  Material Design Icons (Apache License 2.0), https://github.com/google/material-design-icons

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:fitsSystemWindows="false">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/zl_reel_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:overScrollMode="never" />
+
+    <!-- 拖动时间提示。 -->
+    <TextView
+        android:id="@+id/zl_reel_scrub_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="36dp"
+        android:background="@drawable/zl_video_reel_scrub_time_bg"
+        android:fontFamily="monospace"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- 底部进度条。 -->
+    <com.github.zlvideoreel.ui.ZLVideoReelProgressView
+        android:id="@+id/zl_reel_progress"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="4dp"
+        android:contentDescription="@string/zl_video_reel_progress"
+        android:visibility="gone" />
+
+    <ImageButton
+        android:id="@+id/zl_reel_close"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="start|top"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/zl_video_reel_close"
+        android:padding="8dp"
+        android:src="@drawable/zl_video_reel_ic_close" />
+
+    <!-- 业务叠层。 -->
+    <FrameLayout
+        android:id="@+id/zl_reel_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false"
+        android:visibility="gone" />
+</FrameLayout>

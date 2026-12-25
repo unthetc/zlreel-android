@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZLVideoReel Sample</string>
+    <string name="open_reel">Open Kaiyan reel</string>
+    <string name="kaiyan_empty">Kaiyan returned no videos</string>
+    <string name="kaiyan_failed">Kaiyan load failed: %1$s</string>
+    <string name="like_toast">like %1$s</string>
+    <string name="comment_toast">comment %1$s</string>
+    <string name="share_toast">share %1$s</string>
+</resources>

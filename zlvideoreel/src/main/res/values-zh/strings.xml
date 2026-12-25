@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_video_reel_close">关闭</string>
+    <string name="zl_video_reel_play">播放</string>
+    <string name="zl_video_reel_publisher">发布者</string>
+    <string name="zl_video_reel_like">点赞</string>
+    <string name="zl_video_reel_comment">评论</string>
+    <string name="zl_video_reel_share">转发</string>
+    <string name="zl_video_reel_progress">播放进度</string>
+</resources>

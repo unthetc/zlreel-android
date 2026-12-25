@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:clipChildren="false">
+
+    <!-- 视频画面。 -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/zl_reel_player"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:keepScreenOn="true"
+        app:resize_mode="fit"
+        app:surface_type="texture_view"
+        app:use_controller="false"
+        app:shutter_background_color="@android:color/black" />
+
+    <ImageView
+        android:id="@+id/zl_reel_poster"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop" />
+
+    <ImageView
+        android:id="@+id/zl_reel_play_icon"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center"
+        android:background="@drawable/zl_video_reel_play_bg"
+        android:contentDescription="@string/zl_video_reel_play"
+        android:padding="16dp"
+        android:src="@drawable/zl_video_reel_ic_play"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <ProgressBar
+        android:id="@+id/zl_reel_loading"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:indeterminateTint="@android:color/white"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <!-- 文案底边距。 -->
+    <LinearLayout
+        android:id="@+id/zl_reel_caption_block"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="58dp"
+        android:paddingBottom="40dp">
+
+        <TextView
+            android:id="@+id/zl_reel_author"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:shadowColor="#CC000000"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            tools:text="@author" />
+
+        <TextView
+            android:id="@+id/zl_reel_caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:shadowColor="#CC000000"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:textColor="#E6FFFFFF"
+            android:textSize="14sp"
+            tools:text="caption" />
+    </LinearLayout>
+
+    <!-- 侧栏图标。 -->
+    <LinearLayout
+        android:id="@+id/zl_reel_action_column"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|bottom"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingEnd="12dp"
+        android:paddingBottom="100dp">
+
+        <ImageView
+            android:id="@+id/zl_reel_publisher"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/zl_video_reel_publisher_ring"
+            android:contentDescription="@string/zl_video_reel_publisher"
+            android:padding="1.5dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/zl_reel_like"
+            style="@style/ZlReelActionButton"
+            android:contentDescription="@string/zl_video_reel_like"
+            android:src="@drawable/zl_video_reel_ic_like" />
+
+        <TextView
+            android:id="@+id/zl_reel_like_count"
+            style="@style/ZlReelActionCount.Spaced"
+            tools:text="12" />
+
+        <ImageView
+            android:id="@+id/zl_reel_comment"
+            style="@style/ZlReelActionButton"
+            android:contentDescription="@string/zl_video_reel_comment"
+            android:src="@drawable/zl_video_reel_ic_comment" />
+
+        <TextView
+            android:id="@+id/zl_reel_comment_count"
+            style="@style/ZlReelActionCount.Spaced"
+            tools:text="8" />
+
+        <ImageView
+            android:id="@+id/zl_reel_share"
+            style="@style/ZlReelActionButton"
+            android:contentDescription="@string/zl_video_reel_share"
+            android:src="@drawable/zl_video_reel_ic_share" />
+
+        <TextView
+            android:id="@+id/zl_reel_share_count"
+            style="@style/ZlReelActionCount"
+            tools:text="3" />
+    </LinearLayout>
+</FrameLayout>
+

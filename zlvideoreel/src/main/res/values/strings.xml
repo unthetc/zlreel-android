@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_video_reel_close">Close</string>
+    <string name="zl_video_reel_play">Play</string>
+    <string name="zl_video_reel_publisher">Publisher</string>
+    <string name="zl_video_reel_like">Like</string>
+    <string name="zl_video_reel_comment">Comment</string>
+    <string name="zl_video_reel_share">Share</string>
+    <string name="zl_video_reel_progress">Playback progress</string>
+</resources>
