@@ -59,13 +59,16 @@ Config knobs: `ZLVideoReelConfiguration` + `ZLVideoReelUIConfiguration`
 ## Host integration
 
 ```kotlin
-include(":zlvideoreel")
-project(":zlvideoreel").projectDir = file("path/to/zlreel-android/zlvideoreel")
-```
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
+}
 
-JitPack:
-
-```kotlin
+// module build.gradle.kts
 implementation("com.github.unthetc:zlreel-android:0.1.0")
 ```
 
@@ -73,7 +76,7 @@ Map your domain models → `ZLVideoReelItem` in the app layer; keep network / fe
 
 ## Sample media
 
-Sample **demo only** uses Kaiyan public APIs (historical TiktokVideo reference tree was removed 2026-10-20):
+Sample **demo only** uses Kaiyan public APIs:
 
 - `/api/v4/rankList/videos?strategy=weekly`
 - fallback `/api/v2/feed` via `nextPageUrl`
